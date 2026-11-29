@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "tool_version": "0.1.0-beta.1",
+  "mode": "offline-evidence",
+  "as_of": "2030-01-01T00:00:00+00:00",
+  "results": [
+    {
+      "record_number": 1,
+      "observed_resolution": true,
+      "root_cause": "unconfirmed",
+      "findings": [
+        {
+          "code": "unknown_installation_present",
+          "severity": "unknown",
+          "explanation": "Not verified in supplied evidence."
+        },
+        {
+          "code": "unknown_registration_stale",
+          "severity": "unknown",
+          "explanation": "Not verified in supplied evidence."
+        },
+        {
+          "code": "symptoms_resolved",
+          "severity": "info",
+          "explanation": "Observed sign-in symptoms resolved; the underlying cause remains unproven."
+        },
+        {
+          "code": "process_count_not_cause",
+          "severity": "info",
+          "explanation": "Multiple processes can be normal; count alone does not prove stale registrations."
+        }
+      ]
+    }
+  ],
+  "limitations": "Evidence review only; no live validation or root-cause proof."
+}

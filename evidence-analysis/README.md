@@ -35,3 +35,7 @@ Collect before/after user-visible symptoms and installation state. Inventory syn
 - [Contributing](CONTRIBUTING.md): changes and synthetic regression cases.
 
 No result establishes a root cause by itself. This beta implements the documented offline rules only; live collection and full product/environment certification are outside this version's scope.
+
+## Detailed operating reference
+
+[Operator guide](OPERATOR-GUIDE.md) includes evidence mappings, complete procedures, parameter and exit-code tables, the rule catalogue, troubleshooting and a real CLI-generated [synthetic result](examples/expected-report.json).
