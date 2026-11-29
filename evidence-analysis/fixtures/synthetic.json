@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "sign_in_loop_before": true,
+      "sign_in_loop_after": false,
+      "reinstall_performed": true,
+      "process_count": 3
+    }
+  ]
+}

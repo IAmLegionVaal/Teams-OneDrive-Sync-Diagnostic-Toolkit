@@ -5,13 +5,13 @@ A PowerShell toolkit for Microsoft Teams and OneDrive support checks and selecte
 ## Diagnostic script
 
 ```powershell
-powershell.exe -ExecutionPolicy Bypass -File .\Teams_OneDrive_Sync_Diagnostic_Toolkit.ps1
+powershell.exe -File .\Teams_OneDrive_Sync_Diagnostic_Toolkit.ps1
 ```
 
 ## Repair script
 
 ```powershell
-powershell.exe -ExecutionPolicy Bypass -File .\Teams_OneDrive_Repair_Toolkit.ps1 -ResetOneDrive -DryRun
+powershell.exe -File .\Teams_OneDrive_Repair_Toolkit.ps1 -ResetOneDrive -DryRun
 ```
 
 Examples:
@@ -46,3 +46,7 @@ Dewald Pretorius — L2 IT Support Engineer
 - [Pester static validation](tests/StaticQuality.Tests.ps1) and [read-only CI workflow](.github/workflows/pester-static-qa.yml).
 
 These case studies are anonymized. Review all commands and check the actual environment before execution. CI passing does **not** mean the original incident is fully remediated.
+
+## Offline evidence analysis (0.1.0-beta.1)
+
+Created by Dewald. See [evidence-analysis](evidence-analysis/README.md) for separately runnable, read-only analysis, synthetic tests and operational runbooks. This addition does not invoke the existing repair scripts. Follow organizational signing policy when running PowerShell.
